@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int sortgreat(int a, int b, int c, int d){
+int sortgreat(int a, int b, int c, int d){ // Sort the numbers from greatest to smallest
 
     int num1[] = {a, b, c, d};
     int size = sizeof(num1)/sizeof(num1[0]);
@@ -22,7 +22,7 @@ int sortgreat(int a, int b, int c, int d){
 
 }
 
-int sortless(int a, int b, int c, int d){
+int sortless(int a, int b, int c, int d){ // From smallest to greatest
 
     int num1[] = {a, b, c, d};
     int size = sizeof(num1)/sizeof(num1[0]);
